@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.routine",
+  "name": "Step by Step",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Step-by-step routines with a timer and an animated picture for every step.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}

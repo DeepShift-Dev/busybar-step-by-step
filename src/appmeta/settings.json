@@ -1,0 +1,41 @@
+{
+  "format_version": 1,
+  "version": 5,
+  "fields": {
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A soft blip as each step is ticked off, a chime when a step's time is up and when the routine ends, and a soft low note when the wheel goes no further.",
+      "default": true
+    },
+    "reminder": {
+      "type": "boolean",
+      "label": "Late reminder",
+      "description": "When a step runs over its time: a soft chime every 3 minutes until it is ticked off or paused, after the one chime when the time is up. Needs Sounds on.",
+      "default": false
+    },
+    "names": {
+      "type": "string",
+      "label": "Routine names",
+      "description": "Names for the routines you build on the bar, separated by commas: the first goes to My routine 1, the next to My routine 2. Example: Saturday jobs, After school",
+      "max_length": 120,
+      "default": ""
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    }
+  }
+}
